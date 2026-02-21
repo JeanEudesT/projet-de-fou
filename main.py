@@ -1,5 +1,5 @@
 produit = "Coffee"
-prix = 3.50
+prix = 5.50
 quantite = 2
 
 total = prix * quantite
